@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currency Exposure Check: free agent skill | Forex Trading Skills</title>
+<meta name="description" content="Breaks every open and planned forex trade into its two currency legs, nets the exposure per currency in the account currency, and shows when several trades...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/forex-trading-skills/skill/currency-exposure-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Forex Trading Skills">
+<meta property="og:title" content="Currency Exposure Check: free agent skill | Forex Trading Skills">
+<meta property="og:description" content="Breaks every open and planned forex trade into its two currency legs, nets the exposure per currency in the account currency, and shows when several trades are really one large bet, with a total-risk...">
+<meta property="og:url" content="https://asimcreative.github.io/forex-trading-skills/skill/currency-exposure-check/">
+<meta property="og:image" content="https://asimcreative.github.io/forex-trading-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Forex Trading Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/forex-trading-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b4f6c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/forex-trading-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Currency Exposure Check","name":"Currency Exposure Check","description":"Breaks every open and planned forex trade into its two currency legs, nets the exposure per currency in the account currency, and shows when several trades are really one large bet, with a total-risk figure to compare against the trader's limit. Use when someone asks \"am I overexposed to the dollar\", \"are my trades correlated\", \"can I trade EUR/USD and GBP/USD together\", \"net exposure\", or has three or more forex trades open at once.","url":"https://asimcreative.github.io/forex-trading-skills/skill/currency-exposure-check/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"currency exposure check, forex, forex-trading, currency-trading, fx, pip-calculator","isPartOf":{"@type":"CreativeWork","name":"Forex Trading Skills","url":"https://asimcreative.github.io/forex-trading-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/forex-trading-skills/skill/currency-exposure-check/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Forex Trading Skills","item":"https://asimcreative.github.io/forex-trading-skills/"},{"@type":"ListItem","position":2,"name":"Currency Exposure Check","item":"https://asimcreative.github.io/forex-trading-skills/skill/currency-exposure-check/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Forex Trading Skills</a> / Currency Exposure Check</nav>
+<h1>Currency Exposure Check</h1>
+<p>Breaks every open and planned forex trade into its two currency legs, nets the exposure per currency in the account currency, and shows when several trades are really one large bet, with a total-risk figure to compare against the trader's limit. Use when someone asks &quot;am I overexposed to the dollar&quot;, &quot;are my trades correlated&quot;, &quot;can I trade EUR/USD and GBP/USD together&quot;, &quot;net exposure&quot;, or has three or more forex trades open at once.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/forex-trading-skills/blob/main/skills/currency-exposure-check/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and practice. They are not financial advice, they do not say what to buy or sell, and no method removes the risk of losing money. Trading on margin can lose money quickly. Forex rules differ by country, so check your regulator and a licensed adviser.</p>
+<div class="layout">
+<article class="skill">
+<p>A trader with five small positions can hold one large bet without knowing it. If each trade is sold dollars against something else, a single strong dollar day hits them all. This skill lists each leg, totals what the account owns and owes in each currency, and adds up the money at risk on trades that would lose together. It reports what is there. Whether to change anything is the user's call.</p>
+<h2 id="what-to-collect">What to collect</h2>
+<p>Ask the user to paste their open positions and any orders they plan to place, with for each:</p>
+<ul><li>Pair, direction (buy or sell) and size in lots or units.</li><li>Entry price, current price and stop.</li><li>The account currency.</li></ul>
+<p>A screenshot or export from the platform is fine. Confirm units per lot with the broker if there is any doubt.</p>
+<h2 id="step-1-split-into-legs">Step 1: split into legs</h2>
+<p>For each trade, the base currency leg is the units, and the quote currency leg is units times price, with opposite signs.</p>
+<pre><code class="language-text">buy  BASE/QUOTE, U units at P  -&gt;  BASE +U        QUOTE -U x P
+sell BASE/QUOTE, U units at P  -&gt;  BASE -U        QUOTE +U x P</code></pre>
+<p>Hypothetical positions:</p>
+<div class="table"><table><thead><tr><th>Trade</th><th>Units</th><th>Price</th><th>Legs</th></tr></thead><tbody><tr><td>Buy EUR/USD</td><td>20,000</td><td>1.0850</td><td>EUR +20,000, USD -21,700</td></tr><tr><td>Buy GBP/USD</td><td>10,000</td><td>1.2700</td><td>GBP +10,000, USD -12,700</td></tr><tr><td>Sell USD/JPY</td><td>15,000</td><td>150.00</td><td>USD -15,000, JPY +2,250,000</td></tr><tr><td>Buy EUR/JPY</td><td>10,000</td><td>162.75</td><td>EUR +10,000, JPY -1,627,500</td></tr></tbody></table></div>
+<h2 id="step-2-net-each-currency-and-convert">Step 2: net each currency and convert</h2>
+<p>Add the legs per currency, then convert each net amount into the account currency at current rates.</p>
+<div class="table"><table><thead><tr><th>Currency</th><th>Net</th><th>In USD (approx.)</th></tr></thead><tbody><tr><td>EUR</td><td>+30,000</td><td>+32,550</td></tr><tr><td>GBP</td><td>+10,000</td><td>+12,700</td></tr><tr><td>JPY</td><td>+622,500</td><td>+4,150</td></tr><tr><td>USD</td><td>-49,400</td><td>-49,400</td></tr></tbody></table></div>
+<p>Read it in words: &quot;You are short about 49,000 dollars, held mostly as euros. A broad dollar rally is the single risk that hurts most of this book.&quot; The positive legs and the negative leg roughly balance, which is a sanity check on the arithmetic.</p>
+<h2 id="step-3-add-up-risk-that-moves-together">Step 3: add up risk that moves together</h2>
+<p>Exposure is size; risk is what is lost at the stops. Group trades that share a currency in the same direction, and sum the money lost if every stop in the group is hit.</p>
+<ul><li>In the example, the first three trades are all short USD. If the stops would lose 30, 25 and 20 USD, the group risk is 75 USD, not &quot;three trades of about 25&quot;.</li><li>Compare the group risk with the user's limit for total open risk. If they have no limit, explain why one helps and let them set it.</li></ul>
+<p>Be honest about the limits of this method. Pairs that share a currency often move together, but not always, and the strength of the link changes over time. If the user wants a correlation figure, compute it from price data they provide, state the period and timeframe used, and say that past correlation can break, often at the worst moment.</p>
+<h2 id="step-4-look-for-the-hidden-doubles">Step 4: look for the hidden doubles</h2>
+<p>Flag these patterns:</p>
+<ul><li>Buying one pair and selling another that is almost its mirror (for example long EUR/USD and long USD/CHF). The trades partly cancel, so the user pays two spreads and two swaps for a small net position.</li><li>Several crosses that all involve the same currency on the same side, such as long GBP/JPY, long GBP/CHF and long GBP/AUD: a large bet on the pound.</li><li>A planned new trade that would add to the largest existing net exposure.</li><li>A big net exposure to a currency with a high-impact event coming up this week.</li></ul>
+<h2 id="step-5-report">Step 5: report</h2>
+<p>Give the net exposure per currency in the account currency, the biggest single risk in one sentence, the group risk on trades that move together compared with the user's limit, and any doubled or cancelling positions. Offer options the user might consider, such as not adding the planned trade, reducing size on one of the linked trades, or leaving things as they are. Do not close or change positions. Do not frame any option as the right trade.</p>
+<h2 id="quick-self-check-for-the-user">Quick self-check for the user</h2>
+<p>Teach them to ask, before each new trade: &quot;Which currency am I buying and which am I selling, and do I already hold that same bet somewhere else?&quot;</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/forex-trading-skills --skill currency-exposure-check</code></pre><p>Or copy the <code>skills/currency-exposure-check</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#what-to-collect">What to collect</a></li><li><a href="#step-1-split-into-legs">Step 1: split into legs</a></li><li><a href="#step-2-net-each-currency-and-convert">Step 2: net each currency and convert</a></li><li><a href="#step-3-add-up-risk-that-moves-together">Step 3: add up risk that moves together</a></li><li><a href="#step-4-look-for-the-hidden-doubles">Step 4: look for the hidden doubles</a></li><li><a href="#step-5-report">Step 5: report</a></li><li><a href="#quick-self-check-for-the-user">Quick self-check for the user</a></li></ul></div>
+<div class="box"><h2>More Forex Trading Skills</h2><ul><li><a href="../currency-pair-reader/">Currency Pair Reader</a></li><li><a href="../demo-to-live-plan/">Demo to Live Plan</a></li><li><a href="../forex-broker-due-diligence/">Forex Broker Due Diligence</a></li><li><a href="../forex-lot-size-calculator/">Forex Lot Size Calculator</a></li><li><a href="../forex-pair-selection/">Forex Pair Selection</a></li><li><a href="../forex-pre-trade-check/">Forex Pre-Trade Check</a></li><li><a href="../forex-stop-placement/">Forex Stop Placement</a></li><li><a href="../forex-trade-journal/">Forex Trade Journal</a></li><li><a href="../forex-trading-plan/">Forex Trading Plan</a></li><li><a href="../margin-requirement-check/">Margin Requirement Check</a></li><li><a href="../news-event-risk-plan/">News Event Risk Plan</a></li><li><a href="../pip-value-calculator/">Pip Value Calculator</a></li><li><a href="../signal-and-robot-offer-check/">Signal and Robot Offer Check</a></li><li><a href="../spread-and-commission-check/">Spread and Commission Check</a></li><li><a href="../swap-and-rollover-check/">Swap and Rollover Check</a></li><li><a href="../trading-session-planner/">Trading Session Planner</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

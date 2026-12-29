@@ -1,0 +1,16 @@
+{
+  "name": "forex-trading-skills",
+  "description": "Forex traders who want correct pip math, sized trades, a session timetable and written rules. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "forex-trading-skills",
+      "source": "./",
+      "description": "Forex traders who want correct pip math, sized trades, a session timetable and written rules. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}

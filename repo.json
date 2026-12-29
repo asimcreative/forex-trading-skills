@@ -1,0 +1,28 @@
+{
+  "name": "forex-trading-skills",
+  "title": "Forex Trading Skills",
+  "headline": "forex traders who want correct pip math, sized trades, a session timetable and written rules",
+  "description": "Agent skills for forex: pips, lot sizes, sessions, spreads, news risk",
+  "intro": "Forex Trading Skills is a free, open-source collection of 17 agent skills for learning and practising currency trading with clear rules and honest numbers. Each skill is a SKILL.md file that teaches an AI agent one forex job, such as pip value, lot sizing, session times, spread and swap costs, news risk or a written trading plan. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For beginners who want to understand what a currency quote, a pip and a lot really mean before risking money, and for part-time traders who want their agent to check the arithmetic, map sessions to their own time zone, measure costs and hold them to their own written plan. Every skill uses the trader's own broker figures and rules, explains the risk plainly and leaves every order and deposit to the trader.",
+  "notice": "These skills are for education and practice. They are not financial advice, they do not say what to buy or sell, and no method removes the risk of losing money. Trading on margin can lose money quickly. Forex rules differ by country, so check your regulator and a licensed adviser.",
+  "accent": "#0b4f6c",
+  "category": "productivity",
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "forex", "forex-trading", "currency-trading", "fx", "pip-calculator", "lot-size", "position-sizing", "risk-management", "trading-plan", "trading-journal", "trading-sessions", "economic-calendar", "day-trading"],
+  "tryFirst": [
+    { "problem": "I do not know how much one pip is worth on GBP/JPY in my account", "skill": "pip-value-calculator" },
+    { "problem": "What lot size should I use for 1% risk with a 30 pip stop?", "skill": "forex-lot-size-calculator" },
+    { "problem": "What time does the London session open where I live?", "skill": "trading-session-planner" },
+    { "problem": "Should I hold my trade through the jobs report on Friday?", "skill": "news-event-risk-plan" },
+    { "problem": "I keep breaking my rules and want a written plan", "skill": "forex-trading-plan" },
+    { "problem": "Someone on social media offers to trade my account for a monthly return", "skill": "signal-and-robot-offer-check" }
+  ],
+  "faq": [
+    { "q": "What is a pip in forex?", "a": "A pip is a standard unit of price movement for a currency pair. For most pairs it is 0.0001, and for pairs quoted in Japanese yen it is 0.01. Many platforms show one more digit, a tenth of a pip, so check which one your platform calls a point." },
+    { "q": "How much is a standard lot in forex?", "a": "By common convention a standard lot is 100,000 units of the base currency, a mini lot 10,000 and a micro lot 1,000. Brokers can differ, so read the contract size on your broker's instrument page before sizing a trade." },
+    { "q": "How do I calculate lot size from my risk?", "a": "Decide the money you accept losing at the stop, then divide it by the stop distance in pips times the pip value of one lot, including costs. Round the result down to your broker's lot step so the risk rule still holds." },
+    { "q": "What is swap or rollover in forex?", "a": "Swap is the overnight financing a broker credits or charges when a position is held past its daily rollover. It reflects the interest rate gap between the two currencies plus the broker's markup, and rates change often, so read them in your platform's instrument details." },
+    { "q": "Is margin the same as risk?", "a": "No. Margin is the deposit the broker holds while a position is open, and risk is what you lose if your stop is hit. A small margin can control a large position, so check the loss at your stop and the stop-out level, not only the margin." },
+    { "q": "Is forex trading legal everywhere?", "a": "No. Rules on retail forex trading, offshore brokers and sending money abroad differ by country. Check your national financial regulator and central bank rules, and ask a licensed adviser if you are unsure." }
+  ]
+}

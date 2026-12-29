@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forex Lot Size Calculator: free agent skill | Forex Trading Skills</title>
+<meta name="description" content="Turns a risk amount and a stop distance in pips into a lot size for a currency pair, with the spread, commission, broker lot steps and account currency...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/forex-trading-skills/skill/forex-lot-size-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Forex Trading Skills">
+<meta property="og:title" content="Forex Lot Size Calculator: free agent skill | Forex Trading Skills">
+<meta property="og:description" content="Turns a risk amount and a stop distance in pips into a lot size for a currency pair, with the spread, commission, broker lot steps and account currency handled, and the answer rounded down so the...">
+<meta property="og:url" content="https://asimcreative.github.io/forex-trading-skills/skill/forex-lot-size-calculator/">
+<meta property="og:image" content="https://asimcreative.github.io/forex-trading-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Forex Trading Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/forex-trading-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b4f6c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/forex-trading-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Forex Lot Size Calculator","name":"Forex Lot Size Calculator","description":"Turns a risk amount and a stop distance in pips into a lot size for a currency pair, with the spread, commission, broker lot steps and account currency handled, and the answer rounded down so the risk rule holds. Use when someone asks \"what lot size should I use\", \"lot size for 1% risk with a 25 pip stop\", \"how many micro lots\", \"is 1 lot too big for my account\", or wants to size a forex trade before placing it.","url":"https://asimcreative.github.io/forex-trading-skills/skill/forex-lot-size-calculator/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"forex lot size calculator, forex, forex-trading, currency-trading, fx, pip-calculator","isPartOf":{"@type":"CreativeWork","name":"Forex Trading Skills","url":"https://asimcreative.github.io/forex-trading-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/forex-trading-skills/skill/forex-lot-size-calculator/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Forex Trading Skills","item":"https://asimcreative.github.io/forex-trading-skills/"},{"@type":"ListItem","position":2,"name":"Forex Lot Size Calculator","item":"https://asimcreative.github.io/forex-trading-skills/skill/forex-lot-size-calculator/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Forex Trading Skills</a> / Forex Lot Size Calculator</nav>
+<h1>Forex Lot Size Calculator</h1>
+<p>Turns a risk amount and a stop distance in pips into a lot size for a currency pair, with the spread, commission, broker lot steps and account currency handled, and the answer rounded down so the risk rule holds. Use when someone asks &quot;what lot size should I use&quot;, &quot;lot size for 1% risk with a 25 pip stop&quot;, &quot;how many micro lots&quot;, &quot;is 1 lot too big for my account&quot;, or wants to size a forex trade before placing it.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/forex-trading-skills/blob/main/skills/forex-lot-size-calculator/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and practice. They are not financial advice, they do not say what to buy or sell, and no method removes the risk of losing money. Trading on margin can lose money quickly. Forex rules differ by country, so check your regulator and a licensed adviser.</p>
+<div class="layout">
+<article class="skill">
+<p>In forex the stop is measured in pips and the size is measured in lots, so sizing is a conversion problem. Get the pip value right, decide the money at risk, and the lot size follows. This skill does that conversion for one trade, explains it, and refuses to round in the direction that breaks the trader's own rule. The agent calculates. The trader places the order.</p>
+<h2 id="ask-for-these-first">Ask for these first</h2>
+<ol><li>Account currency and current balance or equity. Ask which one their plan uses.</li><li>Risk per trade as a percent or a fixed amount. If they have none, explain that many traders choose a small fixed fraction and let them set it; do not set it for them.</li><li>The pair and the direction.</li><li>Planned entry and stop, or the stop distance in pips.</li><li>The broker's units per lot, minimum lot and lot step (often 0.01, but confirm).</li><li>Commission per lot per side, if the account charges one, and the typical spread at the time they plan to trade.</li><li>Whether other trades are open on pairs that share a currency with this one.</li></ol>
+<h2 id="method">Method</h2>
+<pre><code class="language-text">risk_money       = balance x risk_percent
+pip_value_1_lot  = pip_size x units_per_lot, converted to account currency
+cost_per_lot     = commission_round_trip + spread_pips x pip_value_1_lot
+loss_per_lot     = stop_pips x pip_value_1_lot + cost_per_lot
+lots             = risk_money / loss_per_lot
+lots             = round DOWN to the lot step
+actual_risk      = lots x loss_per_lot</code></pre>
+<p>Report <code>actual_risk</code> next to <code>risk_money</code>. If <code>lots</code> rounds to less than the minimum lot, the trade does not fit the rule. Say so plainly. Do not suggest a tighter stop to make it fit; the stop should come from the chart and the trade idea, not from the account size.</p>
+<h2 id="a-full-example">A full example</h2>
+<p>Hypothetical numbers only.</p>
+<p>Account 3,000 USD. Risk 1% = 30 USD. Short GBP/USD with a 40 pip stop. Units per lot 100,000, lot step 0.01. Commission 7 USD per lot round trip (say). Spread around 1.2 pips.</p>
+<ul><li>Pip value for 1 lot: 0.0001 x 100,000 = 10 USD.</li><li>Cost per lot: 7 + 1.2 x 10 = 19 USD.</li><li>Loss per lot: 40 x 10 + 19 = 419 USD.</li><li>Lots: 30 / 419 = 0.0716, rounded down to 0.07.</li><li>Actual risk: 0.07 x 419 = 29.33 USD, inside the 30 limit.</li></ul>
+<p>Same account, same risk, but the pair is EUR/JPY with a 60 pip stop and USD/JPY at 150.00 (say):</p>
+<ul><li>Pip value for 1 lot: 0.01 x 100,000 = 1,000 JPY = 6.67 USD.</li><li>Loss per lot before costs: 60 x 6.67 = 400 USD. Say spread 2 pips (13.34 USD) and commission 7 USD: 420.34 USD.</li><li>Lots: 30 / 420.34 = 0.071, rounded down to 0.07. Actual risk: 0.07 x 420.34 = 29.42 USD.</li></ul>
+<h2 id="quick-reference-the-user-can-keep">Quick reference the user can keep</h2>
+<p>For a USD account on a USD-quoted pair such as EUR/USD or GBP/USD, before costs:</p>
+<div class="table"><table><thead><tr><th>Lots</th><th>Units</th><th>Per pip</th><th>20 pip stop</th><th>50 pip stop</th></tr></thead><tbody><tr><td>0.01</td><td>1,000</td><td>0.10</td><td>2</td><td>5</td></tr><tr><td>0.10</td><td>10,000</td><td>1</td><td>20</td><td>50</td></tr><tr><td>1.00</td><td>100,000</td><td>10</td><td>200</td><td>500</td></tr></tbody></table></div>
+<p>This table only holds for that case. For any other pair or account currency, recompute the pip value.</p>
+<h2 id="when-the-result-looks-wrong">When the result looks wrong</h2>
+<ul><li><strong>Far too big.</strong> Usually the stop was entered in pipettes as pips, or the risk was entered as 1 instead of 0.01. Recheck both.</li><li><strong>Zero.</strong> The account is small for the stop. Options are a smaller risk unit with a micro or nano lot account, a different setup with a naturally closer stop, or skipping the trade. All are the user's choice.</li><li><strong>Different from the broker's own calculator.</strong> Ask what spread, commission and conversion rate their tool uses. Small gaps come from those. Large gaps mean a unit error somewhere.</li></ul>
+<h2 id="total-risk-across-open-trades">Total risk across open trades</h2>
+<p>A single trade can be sized correctly while the account is still overexposed. Long EUR/USD and long GBP/USD and short USD/CHF are three trades that all lose if the US dollar strengthens. Add up the money at risk on trades that share a currency in the same direction and compare it with the user's limit for total open risk. If they have no such limit, suggest they write one into their plan.</p>
+<h2 id="margin-check-before-the-answer">Margin check before the answer</h2>
+<p>Ask the broker's margin requirement for the pair. Required margin is roughly the position value in account currency multiplied by the broker's margin rate. If the required margin is a large share of the free margin, a normal move against the trade could trigger a margin call before the stop. Flag that and suggest a smaller size.</p>
+<h2 id="what-to-hand-back">What to hand back</h2>
+<p>The lot size, the units, the pip value, the money lost at the stop with costs, the share of the account that represents, and any warning about correlated trades or margin. End with: &quot;Enter the size in the order ticket yourself and read the platform's risk display before you send it.&quot; Never send or modify an order on the user's behalf.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/forex-trading-skills --skill forex-lot-size-calculator</code></pre><p>Or copy the <code>skills/forex-lot-size-calculator</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#ask-for-these-first">Ask for these first</a></li><li><a href="#method">Method</a></li><li><a href="#a-full-example">A full example</a></li><li><a href="#quick-reference-the-user-can-keep">Quick reference the user can keep</a></li><li><a href="#when-the-result-looks-wrong">When the result looks wrong</a></li><li><a href="#total-risk-across-open-trades">Total risk across open trades</a></li><li><a href="#margin-check-before-the-answer">Margin check before the answer</a></li><li><a href="#what-to-hand-back">What to hand back</a></li></ul></div>
+<div class="box"><h2>More Forex Trading Skills</h2><ul><li><a href="../currency-exposure-check/">Currency Exposure Check</a></li><li><a href="../currency-pair-reader/">Currency Pair Reader</a></li><li><a href="../demo-to-live-plan/">Demo to Live Plan</a></li><li><a href="../forex-broker-due-diligence/">Forex Broker Due Diligence</a></li><li><a href="../forex-pair-selection/">Forex Pair Selection</a></li><li><a href="../forex-pre-trade-check/">Forex Pre-Trade Check</a></li><li><a href="../forex-stop-placement/">Forex Stop Placement</a></li><li><a href="../forex-trade-journal/">Forex Trade Journal</a></li><li><a href="../forex-trading-plan/">Forex Trading Plan</a></li><li><a href="../margin-requirement-check/">Margin Requirement Check</a></li><li><a href="../news-event-risk-plan/">News Event Risk Plan</a></li><li><a href="../pip-value-calculator/">Pip Value Calculator</a></li><li><a href="../signal-and-robot-offer-check/">Signal and Robot Offer Check</a></li><li><a href="../spread-and-commission-check/">Spread and Commission Check</a></li><li><a href="../swap-and-rollover-check/">Swap and Rollover Check</a></li><li><a href="../trading-session-planner/">Trading Session Planner</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

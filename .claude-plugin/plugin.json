@@ -1,0 +1,22 @@
+{
+  "name": "forex-trading-skills",
+  "version": "1.0.0",
+  "description": "Forex traders who want correct pip math, sized trades, a session timetable and written rules. 17 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/forex-trading-skills/",
+  "repository": "https://github.com/asimcreative/forex-trading-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "forex",
+    "forex-trading",
+    "currency-trading"
+  ]
+}

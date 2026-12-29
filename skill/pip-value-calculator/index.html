@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip Value Calculator: free agent skill | Forex Trading Skills</title>
+<meta name="description" content="Works out what one pip is worth in the trader's own account currency for any currency pair and trade size, including yen pairs, cross pairs, fractional pips...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/forex-trading-skills/skill/pip-value-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Forex Trading Skills">
+<meta property="og:title" content="Pip Value Calculator: free agent skill | Forex Trading Skills">
+<meta property="og:description" content="Works out what one pip is worth in the trader's own account currency for any currency pair and trade size, including yen pairs, cross pairs, fractional pips and lots of different sizes. Use when...">
+<meta property="og:url" content="https://asimcreative.github.io/forex-trading-skills/skill/pip-value-calculator/">
+<meta property="og:image" content="https://asimcreative.github.io/forex-trading-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Forex Trading Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/forex-trading-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b4f6c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/forex-trading-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Pip Value Calculator","name":"Pip Value Calculator","description":"Works out what one pip is worth in the trader's own account currency for any currency pair and trade size, including yen pairs, cross pairs, fractional pips and lots of different sizes. Use when someone asks \"how much is a pip worth\", \"pip value for 0.1 lot GBP/JPY\", \"what is a pipette\", \"how many pips is this move\", or needs to turn a move in pips into money before sizing a trade.","url":"https://asimcreative.github.io/forex-trading-skills/skill/pip-value-calculator/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"pip value calculator, forex, forex-trading, currency-trading, fx, pip-calculator","isPartOf":{"@type":"CreativeWork","name":"Forex Trading Skills","url":"https://asimcreative.github.io/forex-trading-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/forex-trading-skills/skill/pip-value-calculator/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Forex Trading Skills","item":"https://asimcreative.github.io/forex-trading-skills/"},{"@type":"ListItem","position":2,"name":"Pip Value Calculator","item":"https://asimcreative.github.io/forex-trading-skills/skill/pip-value-calculator/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Forex Trading Skills</a> / Pip Value Calculator</nav>
+<h1>Pip Value Calculator</h1>
+<p>Works out what one pip is worth in the trader's own account currency for any currency pair and trade size, including yen pairs, cross pairs, fractional pips and lots of different sizes. Use when someone asks &quot;how much is a pip worth&quot;, &quot;pip value for 0.1 lot GBP/JPY&quot;, &quot;what is a pipette&quot;, &quot;how many pips is this move&quot;, or needs to turn a move in pips into money before sizing a trade.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/forex-trading-skills/blob/main/skills/pip-value-calculator/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and practice. They are not financial advice, they do not say what to buy or sell, and no method removes the risk of losing money. Trading on margin can lose money quickly. Forex rules differ by country, so check your regulator and a licensed adviser.</p>
+<div class="layout">
+<article class="skill">
+<p>A pip is a unit of price movement. Its money value depends on three things: the pair, the trade size and the account currency. Traders who mix these up get a loss that is ten times what they expected. This skill turns pips into money and money into pips, shows the working, and flags the places where brokers differ.</p>
+<h2 id="facts-to-confirm-before-any-arithmetic">Facts to confirm before any arithmetic</h2>
+<ul><li><strong>The pair, written as BASE/QUOTE.</strong> In EUR/USD the euro is the base and the US dollar is the quote. A price of 1.0850 means one euro costs 1.0850 dollars. Pip values are always first found in the quote currency.</li><li><strong>The pip size of that pair.</strong> For most pairs one pip is 0.0001. For pairs quoted in Japanese yen it is 0.01. Some brokers list other conventions for exotic pairs or for metals; ask the user to check the instrument details in their platform.</li><li><strong>Fractional pips.</strong> Many platforms show one more digit than the pip, often called a pipette or point. On a five-digit EUR/USD quote of 1.08503, the last digit is a tenth of a pip. A platform that says &quot;point&quot; may mean a pipette, not a pip. This is the most common source of a tenfold error.</li><li><strong>Units per lot.</strong> A common convention is 100,000 units of the base currency for a standard lot, 10,000 for a mini lot and 1,000 for a micro lot. Brokers can differ, and cent accounts change the meaning again. Read the contract size from the broker's instrument page.</li><li><strong>The account currency.</strong> The pip value must end up in the currency the account is held in.</li></ul>
+<h2 id="the-core-calculation">The core calculation</h2>
+<pre><code class="language-text">pip_value_in_quote   = pip_size x units
+pip_value_in_account = pip_value_in_quote converted to the account currency</code></pre>
+<p>How to convert depends on where the account currency sits:</p>
+<ol><li><strong>Account currency is the quote currency</strong> (USD account trading EUR/USD). No conversion. Pip value in quote is already in account currency.</li><li><strong>Account currency is the base currency</strong> (USD account trading USD/JPY). Divide the quote-currency value by the current pair price.</li><li><strong>Account currency is neither</strong> (USD account trading EUR/GBP). Convert the quote currency (GBP) to the account currency using the rate between them (GBP/USD), multiplying or dividing depending on how that pair is quoted.</li></ol>
+<p>Use the current rate for the conversion, and say that pip value in a non-quote account currency moves a little as that rate moves.</p>
+<h2 id="worked-examples">Worked examples</h2>
+<p>All prices and sizes below are hypothetical and only show the method.</p>
+<p><strong>EUR/USD, USD account, 1 standard lot.</strong> 0.0001 x 100,000 = 10 USD per pip. A 0.10 lot (10,000 units) is 1 USD per pip. A 0.01 lot is 0.10 USD per pip.</p>
+<p><strong>USD/JPY at 150.00, USD account, 0.50 lot.</strong> Units 50,000. Pip in yen = 0.01 x 50,000 = 500 JPY. In USD = 500 / 150.00 = 3.33 USD per pip.</p>
+<p><strong>EUR/GBP, USD account, 0.20 lot, GBP/USD at 1.2700.</strong> Units 20,000. Pip in GBP = 0.0001 x 20,000 = 2 GBP. In USD = 2 x 1.2700 = 2.54 USD per pip.</p>
+<p><strong>GBP/JPY, account in EUR, 0.05 lot, EUR/JPY at 162.00.</strong> Units 5,000. Pip in yen = 0.01 x 5,000 = 50 JPY. In EUR = 50 / 162.00 = 0.31 EUR per pip.</p>
+<p><strong>Account in a currency the broker quotes poorly</strong> (for example a local currency with no direct pair). Ask which conversion rate the broker itself uses for profit and loss. It may convert through USD and add a fee. Use their method, not a bank rate.</p>
+<h2 id="going-the-other-way-money-to-pips">Going the other way: money to pips</h2>
+<p>Traders often know the money they will risk and want the stop distance or the size. Two clean forms:</p>
+<pre><code class="language-text">pips_from_money = money / pip_value_in_account
+units_for_money = money / (pips x pip_size converted to account currency per unit)</code></pre>
+<p>If the user wants the size, hand over to a position sizing method and round the size down to the broker's step, never up.</p>
+<h2 id="counting-pips-between-two-prices">Counting pips between two prices</h2>
+<ul><li>Pips = price difference / pip size. From 1.0850 to 1.0812 is 0.0038, which is 38 pips.</li><li>On yen pairs, from 150.20 to 149.65 is 0.55, which is 55 pips.</li><li>If the platform shows five or three decimals, keep the extra digit and report it as tenths: 38.4 pips, not 384.</li><li>For pairs where the pip convention is unclear, show the raw price difference as well as the pip count, so the user can check against their platform.</li></ul>
+<h2 id="errors-to-catch-before-answering">Errors to catch before answering</h2>
+<ul><li>The user says &quot;point&quot; and the platform uses points as pipettes. Ask which one they mean.</li><li>The user quotes a lot size from a different broker or a cent account. Confirm units per lot.</li><li>The user is on a metal, index or crypto CFD and calls the move &quot;pips&quot;. These products have their own tick sizes and contract sizes. Do not apply currency pip rules to them; read the contract specification.</li><li>The account currency changed after a deposit, or the user has several accounts. Ask which account the trade is in.</li><li>A very large or very small result. Sanity check: for a USD account trading a USD-quoted major, one standard lot is 10 USD per pip. If an answer for a similar trade is far from that scale, recheck the units.</li></ul>
+<h2 id="how-to-give-the-answer">How to give the answer</h2>
+<p>State the pip size used, the units, the pip value in quote currency, the conversion rate and its source, and the pip value in account currency. Then give the value for one micro lot as a reference so the user can scale it. Remind them that the platform's own profit and loss display is the final word, and that rates move, so the value shown is for the price at the time of asking.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/forex-trading-skills --skill pip-value-calculator</code></pre><p>Or copy the <code>skills/pip-value-calculator</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#facts-to-confirm-before-any-arithmetic">Facts to confirm before any arithmetic</a></li><li><a href="#the-core-calculation">The core calculation</a></li><li><a href="#worked-examples">Worked examples</a></li><li><a href="#going-the-other-way-money-to-pips">Going the other way: money to pips</a></li><li><a href="#counting-pips-between-two-prices">Counting pips between two prices</a></li><li><a href="#errors-to-catch-before-answering">Errors to catch before answering</a></li><li><a href="#how-to-give-the-answer">How to give the answer</a></li></ul></div>
+<div class="box"><h2>More Forex Trading Skills</h2><ul><li><a href="../currency-exposure-check/">Currency Exposure Check</a></li><li><a href="../currency-pair-reader/">Currency Pair Reader</a></li><li><a href="../demo-to-live-plan/">Demo to Live Plan</a></li><li><a href="../forex-broker-due-diligence/">Forex Broker Due Diligence</a></li><li><a href="../forex-lot-size-calculator/">Forex Lot Size Calculator</a></li><li><a href="../forex-pair-selection/">Forex Pair Selection</a></li><li><a href="../forex-pre-trade-check/">Forex Pre-Trade Check</a></li><li><a href="../forex-stop-placement/">Forex Stop Placement</a></li><li><a href="../forex-trade-journal/">Forex Trade Journal</a></li><li><a href="../forex-trading-plan/">Forex Trading Plan</a></li><li><a href="../margin-requirement-check/">Margin Requirement Check</a></li><li><a href="../news-event-risk-plan/">News Event Risk Plan</a></li><li><a href="../signal-and-robot-offer-check/">Signal and Robot Offer Check</a></li><li><a href="../spread-and-commission-check/">Spread and Commission Check</a></li><li><a href="../swap-and-rollover-check/">Swap and Rollover Check</a></li><li><a href="../trading-session-planner/">Trading Session Planner</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

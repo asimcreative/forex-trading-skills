@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spread and Commission Check: free agent skill | Forex Trading Skills</title>
+<meta name="description" content="Measures the real cost of a forex trade in pips and money from the spread, commission, slippage and conversion fees, compares account types fairly, and shows...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/forex-trading-skills/skill/spread-and-commission-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Forex Trading Skills">
+<meta property="og:title" content="Spread and Commission Check: free agent skill | Forex Trading Skills">
+<meta property="og:description" content="Measures the real cost of a forex trade in pips and money from the spread, commission, slippage and conversion fees, compares account types fairly, and shows how much of a small target the costs eat....">
+<meta property="og:url" content="https://asimcreative.github.io/forex-trading-skills/skill/spread-and-commission-check/">
+<meta property="og:image" content="https://asimcreative.github.io/forex-trading-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Forex Trading Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/forex-trading-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b4f6c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/forex-trading-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Spread and Commission Check","name":"Spread and Commission Check","description":"Measures the real cost of a forex trade in pips and money from the spread, commission, slippage and conversion fees, compares account types fairly, and shows how much of a small target the costs eat. Use when someone asks \"how much does this trade cost\", \"raw spread or standard account\", \"is my broker's spread high\", \"why did my trade open in a loss\", \"commission per lot\", or wants to compare two brokers' costs.","url":"https://asimcreative.github.io/forex-trading-skills/skill/spread-and-commission-check/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"spread and commission check, forex, forex-trading, currency-trading, fx, pip-calculator","isPartOf":{"@type":"CreativeWork","name":"Forex Trading Skills","url":"https://asimcreative.github.io/forex-trading-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/forex-trading-skills/skill/spread-and-commission-check/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Forex Trading Skills","item":"https://asimcreative.github.io/forex-trading-skills/"},{"@type":"ListItem","position":2,"name":"Spread and Commission Check","item":"https://asimcreative.github.io/forex-trading-skills/skill/spread-and-commission-check/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Forex Trading Skills</a> / Spread and Commission Check</nav>
+<h1>Spread and Commission Check</h1>
+<p>Measures the real cost of a forex trade in pips and money from the spread, commission, slippage and conversion fees, compares account types fairly, and shows how much of a small target the costs eat. Use when someone asks &quot;how much does this trade cost&quot;, &quot;raw spread or standard account&quot;, &quot;is my broker's spread high&quot;, &quot;why did my trade open in a loss&quot;, &quot;commission per lot&quot;, or wants to compare two brokers' costs.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/forex-trading-skills/blob/main/skills/spread-and-commission-check/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and practice. They are not financial advice, they do not say what to buy or sell, and no method removes the risk of losing money. Trading on margin can lose money quickly. Forex rules differ by country, so check your regulator and a licensed adviser.</p>
+<div class="layout">
+<article class="skill">
+<p>Costs are the one part of a trade whose sign is known in advance: always negative. For a trader aiming for 5 or 10 pips, a 2 pip round trip cost is a large share of every win. This skill works out the full cost of the user's actual trades, compares account types on equal terms, and shows the effect on their results. It uses only numbers from the user's broker and their own fills, never published rates from memory.</p>
+<h2 id="collect-the-real-numbers">Collect the real numbers</h2>
+<ul><li>Account type and the broker's fee page for it. Ask the user to copy the commission line and any notes about minimum spreads.</li><li>The spread on their pairs at the hours they trade. A &quot;from 0.0 pips&quot; headline describes the best moment, not the average. If the platform shows live spreads, ask for a few readings at their usual times, and one around news and rollover.</li><li>Commission: per lot per side or per round trip, and in which currency. Brokers word this differently. Confirm which.</li><li>Their recent fills, if they have a trade history: requested price versus filled price tells slippage.</li><li>Deposit and withdrawal fees and the currency conversion rate the broker uses if the account is in a different currency from their bank.</li></ul>
+<h2 id="cost-per-trade">Cost per trade</h2>
+<pre><code class="language-text">spread_cost     = spread_pips x pip_value x lots
+commission_cost = commission_per_lot_round_trip x lots
+slippage_cost   = average_slippage_pips x pip_value x lots
+total_cost      = spread_cost + commission_cost + slippage_cost
+cost_in_pips    = total_cost / (pip_value x lots)</code></pre>
+<p>Swap for trades held past the rollover is a separate cost. Work it out with the <code>swap-and-rollover-check</code> skill and add it for trades held overnight.</p>
+<h2 id="comparing-two-account-types">Comparing two account types</h2>
+<p>Put both on a cost-in-pips basis for the same pair and hours. Hypothetical example for EUR/USD, USD account, pip value 10 USD per lot:</p>
+<div class="table"><table><thead><tr><th></th><th>Standard account</th><th>Commission account</th></tr></thead><tbody><tr><td>Typical spread at user's hours</td><td>1.4 pips</td><td>0.3 pips</td></tr><tr><td>Commission round trip per lot</td><td>none</td><td>7 USD = 0.7 pips</td></tr><tr><td>Cost in pips</td><td>1.4</td><td>1.0</td></tr></tbody></table></div>
+<p>On these made-up numbers the commission account is cheaper by 0.4 pips per trade. With other real numbers the answer can flip. Do the sum with the user's figures; do not give a general verdict.</p>
+<h2 id="cost-as-a-share-of-the-plan">Cost as a share of the plan</h2>
+<p>The question that matters is how costs compare with the size of the user's typical move.</p>
+<pre><code class="language-text">cost_share = cost_in_pips / average_target_pips</code></pre>
+<ul><li>With a 1 pip cost and a 30 pip average target, costs take about 3% of each winning move.</li><li>With a 1 pip cost and a 5 pip target, they take 20%. A method that looks profitable before costs can lose after them.</li></ul>
+<p>If the user has a trade history, recompute their results after costs, trade by trade. Show net expectancy per trade before and after. This is often the most useful number the user has never seen.</p>
+<h2 id="why-a-trade-opens-in-a-loss">Why a trade opens in a loss</h2>
+<p>Explain this the first time a beginner asks:</p>
+<ol><li>A buy fills at the ask and is valued at the bid. The gap is the spread.</li><li>Commission, on accounts that charge it, is often taken at the open or shown at once.</li><li>On a fast market, the fill can be worse than the price on screen.</li></ol>
+<p>None of this is a broker cheating in itself. Repeated fills far worse than the screen, or spreads much wider than the broker's own stated typical spread, are worth raising with the broker in writing.</p>
+<h2 id="when-spreads-widen">When spreads widen</h2>
+<p>Ask the user to watch their pairs at these times before trading through them:</p>
+<ul><li>The daily rollover period at the broker.</li><li>Minutes before and after scheduled high-impact news.</li><li>Thin hours between sessions and around holidays.</li><li>Sudden market shocks.</li></ul>
+<p>A stop placed close to price can be triggered by spread widening alone, because the order fills at a bid or ask that briefly moved away. This is a cost of being in the market at that moment.</p>
+<h2 id="report">Report</h2>
+<p>Give, for each pair the user trades: typical spread at their hours, commission in pips, average slippage if known, total cost in pips and money per lot, and cost as a share of their average target. Add one line on what would cut cost most for their style (fewer trades, wider targets, a different account type, or trading at more liquid hours). Any account change or deposit is the user's decision; the agent does not open or change accounts.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/forex-trading-skills --skill spread-and-commission-check</code></pre><p>Or copy the <code>skills/spread-and-commission-check</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#collect-the-real-numbers">Collect the real numbers</a></li><li><a href="#cost-per-trade">Cost per trade</a></li><li><a href="#comparing-two-account-types">Comparing two account types</a></li><li><a href="#cost-as-a-share-of-the-plan">Cost as a share of the plan</a></li><li><a href="#why-a-trade-opens-in-a-loss">Why a trade opens in a loss</a></li><li><a href="#when-spreads-widen">When spreads widen</a></li><li><a href="#report">Report</a></li></ul></div>
+<div class="box"><h2>More Forex Trading Skills</h2><ul><li><a href="../currency-exposure-check/">Currency Exposure Check</a></li><li><a href="../currency-pair-reader/">Currency Pair Reader</a></li><li><a href="../demo-to-live-plan/">Demo to Live Plan</a></li><li><a href="../forex-broker-due-diligence/">Forex Broker Due Diligence</a></li><li><a href="../forex-lot-size-calculator/">Forex Lot Size Calculator</a></li><li><a href="../forex-pair-selection/">Forex Pair Selection</a></li><li><a href="../forex-pre-trade-check/">Forex Pre-Trade Check</a></li><li><a href="../forex-stop-placement/">Forex Stop Placement</a></li><li><a href="../forex-trade-journal/">Forex Trade Journal</a></li><li><a href="../forex-trading-plan/">Forex Trading Plan</a></li><li><a href="../margin-requirement-check/">Margin Requirement Check</a></li><li><a href="../news-event-risk-plan/">News Event Risk Plan</a></li><li><a href="../pip-value-calculator/">Pip Value Calculator</a></li><li><a href="../signal-and-robot-offer-check/">Signal and Robot Offer Check</a></li><li><a href="../swap-and-rollover-check/">Swap and Rollover Check</a></li><li><a href="../trading-session-planner/">Trading Session Planner</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
