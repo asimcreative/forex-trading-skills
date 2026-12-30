@@ -1,10 +1,10 @@
 ---
 name: news-event-risk-plan
-description: Reads the economic calendar for the currencies a trader holds, finds the scheduled events that can move them sharply, and writes clear rules for what to do before, during and after each one, including weekends and unscheduled shocks. Use when someone asks "should I hold through NFP", "what news affects GBP", "how to trade around interest rate decisions", "why did my stop slip on news", "economic calendar", or wants a news rule for their plan.
+description: Reads the economic calendar for the currencies a trader holds, finds the scheduled events that can move them sharply, such as rate decisions, inflation data and the US jobs report (NFP), and writes rules for before, during and after each one, including weekend gaps and unscheduled shocks. Use when someone asks "should I hold my trade through NFP", "what news affects GBP", "how to trade forex around interest rate decisions", "why did my stop slip on news", "forex economic calendar", or wants a news rule for their plan.
 license: MIT
 ---
 
-# News Event Risk Plan
+# Trading Forex Around News and the Economic Calendar
 
 Scheduled economic releases and central bank decisions can move a currency more in one minute than in the rest of the day. Spreads widen, liquidity thins, and stop orders can fill far from their price. The goal of this skill is not to predict the news. It is to know when it is coming and to decide in advance what the trader will do, so the decision is not made in the moment.
 

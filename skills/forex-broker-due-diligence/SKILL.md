@@ -1,10 +1,10 @@
 ---
 name: forex-broker-due-diligence
-description: Walks a trader through checking a forex broker before depositing, covering a licence verified on the regulator's own register, the exact legal entity, client money rules, negative balance protection, costs, execution, withdrawals, local law and warning signs of clone firms. Use when someone asks "is this forex broker legit", "is my broker regulated", "which broker entity am I with", "can I withdraw my money", "broker clone warning", or is about to open a forex account.
+description: Checks whether a forex broker is regulated and safe before a deposit, covering the licence on the regulator's own register, the exact legal entity, client money segregation, negative balance protection, costs, withdrawals, local law and clone firm warning signs. Use when someone asks "is this forex broker legit", "is my broker regulated", "forex broker scam check", "which broker entity am I with", "I cannot withdraw my money from my broker", or is about to open a forex trading account.
 license: MIT
 ---
 
-# Forex Broker Due Diligence
+# Forex Broker Check: Regulation, Safety and Withdrawals
 
 The broker holds the trader's money. A good strategy cannot help if the broker is unlicensed, insolvent or a fraud. This skill is a checklist the user works through before sending any money, with the agent explaining each item and reading documents the user shares. The agent does not recommend a broker, open an account or move funds.
 

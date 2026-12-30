@@ -1,7 +1,7 @@
 {
   "name": "forex-trading-skills",
   "version": "1.0.0",
-  "description": "Forex traders who want correct pip math, sized trades, a session timetable and written rules. 17 skills.",
+  "description": "Forex trading: pip value, lot size and margin calculators, session times, spreads, swap, news risk and a written trading plan. 17 skills.",
   "author": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -17,6 +17,6 @@
     "skills",
     "forex",
     "forex-trading",
-    "currency-trading"
+    "fx"
   ]
 }

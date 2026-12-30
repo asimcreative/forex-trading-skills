@@ -1,10 +1,10 @@
 ---
 name: signal-and-robot-offer-check
-description: Reviews a paid or free forex signal group, trading robot, copy trading leader, course or account manager offer for evidence, hidden risk and scam patterns, and lists the questions to ask before paying or linking an account. Use when someone asks "is this forex signal group real", "should I buy this EA", "copy trading safe", "this mentor shows 300% returns", "someone offers to trade my account", or shares a screenshot of results to judge.
+description: Reviews a paid or free forex signal group, trading robot (EA), copy trading leader, course or account manager offer for proof, hidden risk such as martingale or grid methods, and scam patterns, and lists the questions to ask before paying or linking an account. Use when someone asks "is this forex signal group legit", "should I buy this forex EA", "is copy trading safe", "this mentor shows 300% returns", "someone offers to trade my account", "forex scam", or shares a screenshot of results to judge.
 license: MIT
 ---
 
-# Signal and Robot Offer Check
+# Forex Signal, EA and Copy Trading Scam Check
 
 Offers to make forex trading easy are everywhere: signal channels, automated trading programs, copy trading leaders, mentors and account managers. Some are honest products with real risk. Many show selected results, hide the losing months, or exist only to take deposits. This skill examines an offer the user shares and gives an evidence-based verdict on what is proven, what is not, and what to ask. It does not endorse any seller.
 

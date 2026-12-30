@@ -1,10 +1,10 @@
 ---
 name: forex-pair-selection
-description: Helps a trader choose a short list of currency pairs that fit their trading hours, account size, costs, method and tolerance for movement, using measured spreads and ranges from their own platform rather than reputation. Use when someone asks "which forex pairs should I trade", "best pairs for beginners", "is GBP/JPY too volatile for me", "should I trade exotics", "how many pairs to watch", or has a long watchlist and no focus.
+description: Helps a trader choose a short list of forex pairs that fit their trading hours, account size, costs, method and tolerance for volatility, using spreads and ATR measured on their own platform rather than reputation. Use when someone asks "which forex pairs should I trade", "best currency pairs for beginners", "is GBP/JPY too volatile for me", "should I trade exotic pairs", "how many pairs should I watch", or has a long watchlist and no focus.
 license: MIT
 ---
 
-# Forex Pair Selection
+# Choosing Which Forex Pairs to Trade
 
 Most new traders watch too many pairs and know none of them well. A short list, chosen for reasons the trader can state, makes every other part of the plan easier: the session timetable, the news calendar, the cost check and the journal. This skill compares candidate pairs on measured numbers and helps the user pick two to four. It does not say any pair will be profitable.
 
@@ -46,7 +46,7 @@ Hypothetical measurements for a user trading 1-hour charts in the London and New
 | GBP/JPY | 2.8 | 24 | 12% | about 150 pips |
 | An exotic pair | 40 | 60 | 67% | depends on its pip value |
 
-Widest stop at 0.01 lot means the largest stop distance the 10 USD budget allows at that size: 10 USD / 0.10 USD per pip = 100 pips for USD-quoted pairs. On these made-up numbers, all three main pairs fit the account, GBP/JPY costs a larger share of each move, and on the exotic the spread alone eats two thirds of a normal hourly move.
+Widest stop at 0.01 lot means the largest stop distance the 10 USD budget allows at that size, before costs: 10 USD / 0.10 USD per pip = 100 pips for USD-quoted pairs. For GBP/JPY, 0.01 lot is 10 JPY per pip, which at USD/JPY 150.00 (say) is about 0.067 USD, so 10 / 0.067 = about 150 pips. Take spread and commission off the budget before using these limits. On these made-up numbers, all three main pairs fit the account, GBP/JPY costs a larger share of each move, and on the exotic the spread alone eats two thirds of a normal hourly move.
 
 ## Choosing
 

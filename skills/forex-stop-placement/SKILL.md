@@ -1,10 +1,10 @@
 ---
 name: forex-stop-placement
-description: Places a forex stop where the trade idea is proven wrong, then adjusts it for the spread, the pair's normal range, round numbers, session swings and news, and checks the stop distance still fits the risk rule. Use when someone asks "where should I put my stop loss", "how many pips stop for EUR/USD", "my stop keeps getting hit then price reverses", "stop loss on a sell trade", "ATR stop in pips", or wants to set a stop and target before entering.
+description: Sets a forex stop loss where the trade idea is proven wrong, then adjusts it for the spread, ATR, round numbers, session swings and news, and checks the stop distance in pips still fits the risk rule. Use when someone asks "where should I put my stop loss", "how many pips stop loss for EUR/USD", "my stop keeps getting hit then price reverses", "stop loss on a sell trade", "ATR stop loss", "risk reward ratio", or wants to set a stop and target before entering.
 license: MIT
 ---
 
-# Forex Stop Placement
+# Where to Place a Forex Stop Loss
 
 A stop has one job: get the trader out at the point where the reason for the trade no longer holds. A stop chosen by money ("I will lose 20 dollars") or by habit ("always 15 pips") ignores the chart. A stop that sits exactly at an obvious level often gets touched by normal noise or by the spread. This skill places the stop from the structure first, then makes the practical forex adjustments, then sizes the trade around it.
 

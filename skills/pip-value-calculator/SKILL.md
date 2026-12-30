@@ -1,10 +1,10 @@
 ---
 name: pip-value-calculator
-description: Works out what one pip is worth in the trader's own account currency for any currency pair and trade size, including yen pairs, cross pairs, fractional pips and lots of different sizes. Use when someone asks "how much is a pip worth", "pip value for 0.1 lot GBP/JPY", "what is a pipette", "how many pips is this move", or needs to turn a move in pips into money before sizing a trade.
+description: Works out what one pip is worth in the trader's own account currency for any forex pair and lot size, including yen pairs, cross pairs, pipettes (fractional pips) and broker contract sizes, and converts pips to money and back. Use when someone asks "how much is a pip worth", "pip value for 0.1 lot GBP/JPY", "forex pip calculator", "what is a pipette", "how many pips is this move", or needs to turn a move in pips into money before sizing a trade.
 license: MIT
 ---
 
-# Pip Value Calculator
+# Forex Pip Value Calculator
 
 A pip is a unit of price movement. Its money value depends on three things: the pair, the trade size and the account currency. Traders who mix these up get a loss that is ten times what they expected. This skill turns pips into money and money into pips, shows the working, and flags the places where brokers differ.
 
@@ -51,7 +51,8 @@ Traders often know the money they will risk and want the stop distance or the si
 
 ```text
 pips_from_money = money / pip_value_in_account
-units_for_money = money / (pips x pip_size converted to account currency per unit)
+pip_value_per_unit = pip_size converted to account currency (for 1 unit)
+units_for_money = money / (pips x pip_value_per_unit)
 ```
 
 If the user wants the size, hand over to a position sizing method and round the size down to the broker's step, never up.

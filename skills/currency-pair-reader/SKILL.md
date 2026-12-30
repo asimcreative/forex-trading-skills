@@ -1,10 +1,10 @@
 ---
 name: currency-pair-reader
-description: Explains a currency pair quote in plain words, covering base and quote, bid and ask, what buying or selling the pair means for each currency, majors, crosses and exotics, and why some pairs move together. Use when a beginner asks "what does EUR/USD 1.08 mean", "what happens when I buy GBP/JPY", "difference between bid and ask", "what are major pairs", "why do EUR/USD and USD/CHF move opposite", or is confused by a quote on a platform.
+description: Explains a forex currency pair quote in plain words, covering base and quote currency, bid and ask price, the spread, what buying or selling a pair means, majors, minors (crosses) and exotics, inverse quotes and cross rates. Use when a beginner asks "what does EUR/USD 1.08 mean", "how to read forex quotes", "what happens when I buy GBP/JPY", "difference between bid and ask", "what are the major currency pairs", or is confused by a quote on a trading platform.
 license: MIT
 ---
 
-# Currency Pair Reader
+# How to Read a Forex Currency Pair Quote
 
 Every forex trade is two trades at once: you buy one currency and sell another. Beginners who do not see that double exposure end up holding three positions that are really one big bet on the US dollar. This skill teaches the user to read a quote correctly and to say, in words, what a trade actually exposes them to.
 
@@ -27,7 +27,7 @@ A good check: ask the user to finish the sentence "If I buy USD/JPY, I make mone
 - **Bid** is the price at which the broker will buy from you. You sell at the bid.
 - **Ask** (or offer) is the price at which the broker will sell to you. You buy at the ask.
 - **Spread** is ask minus bid. A new trade starts with a loss of about the spread.
-- On many platforms the chart line shows the bid only. A buy order fills at the ask, which sits above the chart line by the spread. This explains why a buy stop "should not have been hit" by the chart yet fills, and why a sell trade closes at a price the chart never showed.
+- On many platforms the chart line shows the bid only. A buy order fills at the ask, which sits above the chart line by the spread. This explains why a buy stop order, or the stop loss on a sell trade, can trigger when the bid line on the chart never reached that price: those orders fill at the ask, which was there. Spread widening at rollover or news makes this more likely.
 
 Worked example (hypothetical): bid 1.08500, ask 1.08512. Spread = 0.00012 = 1.2 pips. Buy and close at once, and the loss is 1.2 pips plus any commission.
 

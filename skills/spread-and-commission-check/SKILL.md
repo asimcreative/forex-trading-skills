@@ -1,10 +1,10 @@
 ---
 name: spread-and-commission-check
-description: Measures the real cost of a forex trade in pips and money from the spread, commission, slippage and conversion fees, compares account types fairly, and shows how much of a small target the costs eat. Use when someone asks "how much does this trade cost", "raw spread or standard account", "is my broker's spread high", "why did my trade open in a loss", "commission per lot", or wants to compare two brokers' costs.
+description: Measures the real cost of a forex trade in pips and money from spread, commission, slippage and conversion fees, compares raw spread and standard accounts fairly, and shows how much of a small target the costs eat. Use when someone asks "how much does this forex trade cost", "raw spread or standard account", "is my broker's spread high", "why did my trade open in a loss", "commission per lot", "spread widening", or wants to compare two brokers' trading costs.
 license: MIT
 ---
 
-# Spread and Commission Check
+# Forex Spread and Commission Cost Calculator
 
 Costs are the one part of a trade whose sign is known in advance: always negative. For a trader aiming for 5 or 10 pips, a 2 pip round trip cost is a large share of every win. This skill works out the full cost of the user's actual trades, compares account types on equal terms, and shows the effect on their results. It uses only numbers from the user's broker and their own fills, never published rates from memory.
 

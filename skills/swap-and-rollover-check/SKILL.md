@@ -1,10 +1,10 @@
 ---
 name: swap-and-rollover-check
-description: Explains and calculates the overnight swap or rollover charge on a forex position, including the day many brokers charge several nights at once, swap-free account terms and how swap changes a multi-day trade. Use when someone asks "what is swap in forex", "why was I charged at midnight", "triple swap Wednesday", "positive swap", "swap-free or Islamic account", "carry trade cost", or holds trades for days or weeks.
+description: Explains and calculates the overnight swap or rollover fee on a forex position, including the triple swap day, positive and negative swap, swap-free account terms and how swap changes a multi-day trade. Use when someone asks "what is swap in forex", "why was I charged at midnight", "triple swap Wednesday", "how is forex swap calculated", "swap-free or Islamic account", "carry trade cost", or holds forex trades for days or weeks.
 license: MIT
 ---
 
-# Swap and Rollover Check
+# Forex Swap and Rollover Calculator
 
 A spot forex position held past the broker's daily rollover is rolled forward, and the broker credits or debits a financing amount called swap or rollover. It reflects the interest rate gap between the two currencies plus the broker's own markup. For a trade held one night it is small. For a position held for weeks it can decide whether the trade made or lost money. This skill finds the real figures and puts them into the trade's numbers.
 
