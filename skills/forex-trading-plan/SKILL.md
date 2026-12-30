@@ -1,10 +1,10 @@
 ---
 name: forex-trading-plan
-description: Interviews a forex trader and writes a short, testable trading plan covering pairs, sessions, setups, entries, stops, targets, risk per trade, total exposure, news rules, swap, daily stop rules and a review routine, using a fill-in template. Use when someone says "help me write a forex trading plan", "I keep breaking my rules", "what should be in a trading plan", "plan for trading EUR/USD in the London session", or wants written rules before trading with real money.
+description: Interviews a forex trader and writes a short, testable forex trading plan covering pairs, sessions, setups, entries, stops, targets, risk per trade, total exposure, news rules, swap, daily loss limits and a review routine, using a fill-in template. Use when someone says "help me write a forex trading plan", "forex trading plan template", "I keep breaking my rules", "what should be in a trading plan", "trading plan for EUR/USD in the London session", or wants written rules before trading real money.
 license: MIT
 ---
 
-# Forex Trading Plan
+# Forex Trading Plan Template and Rules
 
 A trading plan is a set of written rules the trader agrees to follow before the market opens, when they are calm. It should be short enough to read before every session and specific enough that someone else could say whether a trade broke it. This skill interviews the user and fills in [the plan template](plan-template.md). The agent writes rules from the user's answers. It does not supply a strategy or say it will make money.
 

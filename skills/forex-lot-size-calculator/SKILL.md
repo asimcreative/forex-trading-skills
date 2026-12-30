@@ -1,10 +1,10 @@
 ---
 name: forex-lot-size-calculator
-description: Turns a risk amount and a stop distance in pips into a lot size for a currency pair, with the spread, commission, broker lot steps and account currency handled, and the answer rounded down so the risk rule holds. Use when someone asks "what lot size should I use", "lot size for 1% risk with a 25 pip stop", "how many micro lots", "is 1 lot too big for my account", or wants to size a forex trade before placing it.
+description: Calculates forex lot size (position size) from a risk amount or percent and a stop loss in pips, with pip value, spread, commission, broker lot steps and account currency handled, and rounds down so the risk rule holds. Use when someone asks "what lot size should I use", "lot size for 1% risk with a 25 pip stop", "forex position size calculator", "how many micro lots for a 500 dollar account", "is 1 lot too big for my account", or wants to size a forex trade before placing it.
 license: MIT
 ---
 
-# Forex Lot Size Calculator
+# Forex Lot Size and Position Size Calculator
 
 In forex the stop is measured in pips and the size is measured in lots, so sizing is a conversion problem. Get the pip value right, decide the money at risk, and the lot size follows. This skill does that conversion for one trade, explains it, and refuses to round in the direction that breaks the trader's own rule. The agent calculates. The trader places the order.
 
@@ -46,9 +46,10 @@ Account 3,000 USD. Risk 1% = 30 USD. Short GBP/USD with a 40 pip stop. Units per
 
 Same account, same risk, but the pair is EUR/JPY with a 60 pip stop and USD/JPY at 150.00 (say):
 
-- Pip value for 1 lot: 0.01 x 100,000 = 1,000 JPY = 6.67 USD.
-- Loss per lot before costs: 60 x 6.67 = 400 USD. Say spread 2 pips (13.34 USD) and commission 7 USD: 420.34 USD.
-- Lots: 30 / 420.34 = 0.071, rounded down to 0.07. Actual risk: 0.07 x 420.34 = 29.42 USD.
+- Pip value for 1 lot: 0.01 x 100,000 = 1,000 JPY. In USD: 1,000 / 150.00 = 6.67 USD.
+- Loss per lot before costs: 60 x 6.67 = 400.20 USD. Say spread 2 pips (2 x 6.67 = 13.34 USD) and commission 7 USD: 400.20 + 13.34 + 7 = 420.54 USD.
+- Lots: 30 / 420.54 = 0.0713, rounded down to 0.07. Actual risk: 0.07 x 420.54 = 29.44 USD.
+- The yen pip value moves with USD/JPY. Recompute it at the rate on the day, not the rate from last week.
 
 ## Quick reference the user can keep
 
@@ -64,8 +65,9 @@ This table only holds for that case. For any other pair or account currency, rec
 
 ## When the result looks wrong
 
-- **Far too big.** Usually the stop was entered in pipettes as pips, or the risk was entered as 1 instead of 0.01. Recheck both.
-- **Zero.** The account is small for the stop. Options are a smaller risk unit with a micro or nano lot account, a different setup with a naturally closer stop, or skipping the trade. All are the user's choice.
+- **Far too big.** Usually the stop distance went in ten times too small (a 25 pip stop entered as 2.5), or the risk was entered as 1 instead of 0.01. Recheck both.
+- **Far too small.** The reverse slip: a 25 pip stop entered as 250 because the platform counts points (pipettes), or a yen pair worked out with a pip of 0.0001 instead of 0.01.
+- **Zero.** The account is small for the stop. Options are a broker account with a smaller minimum lot (some offer 0.01 lots or less, check the instrument page), a different setup with a naturally closer stop, or skipping the trade. All are the user's choice.
 - **Different from the broker's own calculator.** Ask what spread, commission and conversion rate their tool uses. Small gaps come from those. Large gaps mean a unit error somewhere.
 
 ## Total risk across open trades

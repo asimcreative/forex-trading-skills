@@ -1,10 +1,10 @@
 ---
 name: forex-pre-trade-check
-description: Runs a short yes or no check on one forex trade just before the order is sent, covering plan match, pair and session, news window, spread now, stop and size, total exposure, swap, margin and the trader's own state. Gives a clear go, wait or no-go against the trader's own rules. Use when someone says "check my trade before I enter", "is this setup within my plan", "pre-trade checklist forex", "should I take this EUR/USD trade by my rules", or pastes an order they are about to place.
+description: Runs a yes or no forex pre-trade checklist on one trade just before the order is sent, covering plan match, pair and session, news window, spread now, stop and lot size, total exposure, swap, margin and the trader's own state, and gives go, wait or no-go against the trader's own rules. Use when someone says "check my trade before I enter", "is this setup within my plan", "pre-trade checklist forex", "does this EUR/USD trade follow my rules", or pastes an order they are about to place.
 license: MIT
 ---
 
-# Forex Pre-Trade Check
+# Forex Pre-Trade Checklist
 
 Most rule breaks happen in the half minute before an order is sent. A fixed check, done every time, catches them. This skill runs the user's planned trade against their own written rules and the current market conditions, and returns go, wait or no-go with the reason. The verdict is about rule fit, never about whether the trade will win. The user sends the order, if they choose to.
 
@@ -50,7 +50,7 @@ Hypothetical: the user wants to buy GBP/USD at 1.2700, stop 1.2675, 0.20 lot, 1,
 
 - Stop distance 25 pips. Pip value at 0.20 lot = 2 USD. Loss at stop = 50 USD before costs.
 - 50 USD is more than three times the 15 USD limit. Item 7 fails.
-- Verdict: no-go at this size. The size that fits is 15 / (25 x 10) = 0.06 lot, rounded down, giving 15 USD at the stop before costs, so 0.05 lot once spread and commission are included. The user decides whether to take the trade at that size or not at all.
+- Verdict: no-go at this size. Before costs the size that fits is 15 / (25 x 10) = 0.06 lot, exactly 15 USD at the stop. With costs, say a 1.2 pip spread and 7 USD commission per lot round trip: loss per lot = 250 + 12 + 7 = 269 USD, and 15 / 269 = 0.056, rounded down to 0.05 lot (13.45 USD at the stop). The user decides whether to take the trade at that size or not at all.
 
 ## Things the agent must not do
 

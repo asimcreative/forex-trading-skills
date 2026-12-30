@@ -1,10 +1,10 @@
 ---
 name: currency-exposure-check
-description: Breaks every open and planned forex trade into its two currency legs, nets the exposure per currency in the account currency, and shows when several trades are really one large bet, with a total-risk figure to compare against the trader's limit. Use when someone asks "am I overexposed to the dollar", "are my trades correlated", "can I trade EUR/USD and GBP/USD together", "net exposure", or has three or more forex trades open at once.
+description: Splits every open and planned forex trade into its two currency legs, nets the exposure per currency in the account currency, and shows when several trades are really one large bet on the US dollar or another currency, with the total risk at the stops compared against the trader's limit. Use when someone asks "am I overexposed to the dollar", "are my forex trades correlated", "can I trade EUR/USD and GBP/USD at the same time", "forex correlation", "net currency exposure", or has three or more forex trades open at once.
 license: MIT
 ---
 
-# Currency Exposure Check
+# Forex Currency Exposure and Correlation Check
 
 A trader with five small positions can hold one large bet without knowing it. If each trade is sold dollars against something else, a single strong dollar day hits them all. This skill lists each leg, totals what the account owns and owes in each currency, and adds up the money at risk on trades that would lose together. It reports what is there. Whether to change anything is the user's call.
 

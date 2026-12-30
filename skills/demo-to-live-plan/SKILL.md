@@ -1,10 +1,10 @@
 ---
 name: demo-to-live-plan
-description: Designs a structured demo practice period for a forex method, sets written criteria for moving to a small live account, and plans the first live weeks with reduced size and a stop rule, covering the real differences between demo and live fills. Use when someone asks "how long should I demo trade", "when am I ready for a live account", "I am profitable on demo but lose live", "how much to start forex with", or wants a step-by-step path from practice to real money.
+description: Plans a forex demo account practice period with written criteria for moving to a small live account, then the first live weeks at reduced size with a stop rule, and explains why demo and live fills differ. Use when someone asks "how long should I demo trade forex", "when am I ready for a live account", "profitable on demo but losing live", "how much money do I need to start forex", "switch from demo to a real account", or wants a step-by-step path from practice to real money.
 license: MIT
 ---
 
-# Demo to Live Plan
+# Forex Demo to Live Account Plan
 
 A demo account is a place to learn the platform and to test whether the trader can follow their own rules. It is not proof that a method makes money, because demo fills, spreads and emotions differ from live ones. This skill turns "practise for a while" into a plan with stages, numbers the user chooses, and exit gates that are checked against the journal rather than against a feeling of readiness.
 

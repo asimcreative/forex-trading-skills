@@ -1,10 +1,10 @@
 ---
 name: trading-session-planner
-description: Maps the Sydney, Tokyo, London and New York forex sessions onto the trader's own time zone, handles daylight saving shifts, marks overlaps, the daily rollover and thin hours, and builds a weekly trading schedule that fits their life. Use when someone asks "what time does the London session open in my time", "best time to trade EUR/USD", "when is the forex market open", "London New York overlap", or wants a trading timetable.
+description: Maps the Sydney, Tokyo, London and New York forex trading sessions onto the trader's own time zone, handles daylight saving shifts, marks overlaps, the daily rollover and thin hours, and builds a weekly trading timetable that fits their life. Use when someone asks "what time does the London session open in my time zone", "forex market hours", "best time to trade EUR/USD", "when is the forex market open", "London New York overlap", or wants a trading schedule.
 license: MIT
 ---
 
-# Trading Session Planner
+# Forex Trading Sessions in Your Time Zone
 
 The spot currency market trades around the clock on weekdays, but it is not equally active all day. Activity follows the business hours of the big financial centres. A trader who knows when their pairs are busy and when they are thin can pick hours that suit their method, and avoid sitting up at night for a market that will not move. This skill builds that timetable in the user's own clock.
 

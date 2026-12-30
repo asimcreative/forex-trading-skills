@@ -1,10 +1,10 @@
 ---
 name: margin-requirement-check
-description: Calculates required margin, free margin, margin level and the price at which a broker would issue a margin call or force-close a forex position, and shows how much of the account a normal move can take. Use when someone asks "how much margin do I need for 1 lot", "what is margin level", "why was my trade closed automatically", "stop out level", "what does 1:500 mean", or is about to open a large position on a small account.
+description: Calculates forex margin requirement, free margin, margin level and the loss at which a broker would issue a margin call or stop out a position, and shows how much of the account a normal move can take. Use when someone asks "how much margin do I need for 1 lot", "forex margin calculator", "what is margin level", "why was my trade closed automatically", "what is stop out level", "what does 1:500 mean", or is about to open a large position on a small account.
 license: MIT
 ---
 
-# Margin Requirement Check
+# Forex Margin, Margin Level and Stop Out Calculator
 
 Margin is the deposit a broker holds while a position is open. It is not the cost of the trade and it is not the risk. Beginners see that a large position needs only a small deposit and conclude it is safe. The opposite is usually true: the smaller the deposit, the larger the position the account can open, and the faster a normal move can empty it. This skill computes the margin numbers and, more importantly, translates them into "how far can price move before your account is in trouble".
 
@@ -42,7 +42,7 @@ The user tries 0.5 lot instead.
 - Margin level hits 100% when equity falls to 542.50, a loss of 457.50, which is about 91 pips.
 - Stop out at 50% means equity of 271.25, a loss of 728.75, about 146 pips. (In practice the used margin may change slightly as price moves; treat these as close estimates.)
 
-A 91 pip move in EUR/USD is not rare over a few days. The account would be in margin call on an ordinary week. Show this to the user in plain words.
+Compare 91 pips with the pair's own measured range: ask the user for the average daily range (or daily ATR) from their platform, and multiply by the number of days they expect to hold. If a few normal days add up to 91 pips, the account can reach margin call in an ordinary week without any news. Show this to the user in plain words.
 
 ## Translate into risk language
 
@@ -53,7 +53,7 @@ Margin numbers only become useful when tied to the stop:
 3. The stop must sit well before the stop-out price. If stop out comes first, the broker will close the trade before the user's plan does, at a worse price.
 4. Compute the exposure multiple. Say what a 1% move in the pair would do to the account: exposure multiple x 1% of equity.
 
-If the user sized the trade from a risk rule (see the `forex-lot-size-calculator` skill), margin is rarely a problem. If they sized it from "what the platform lets me open", it nearly always is.
+If the user sized the trade from a risk rule (see the `forex-lot-size-calculator` skill), margin is usually manageable, but a very tight stop gives a large size, so still compute it. Hypothetical: 1,000 USD account, 10 USD risk, 5 pip stop on EUR/USD gives 0.20 lot, a position of 21,700 USD at 1.0850. At a 3.33% margin rate (1:30) that needs about 723 USD, most of the account. If they sized it from "what the platform lets me open", margin is nearly always the problem.
 
 ## Weekends, news and gaps
 
