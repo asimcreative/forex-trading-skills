@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/forex-trading-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills are for education and practice. They are not financial advice, they do not say what to buy or sell, and no method removes the risk of losing money. Trading on margin can lose money quickly. Forex rules differ by country, so check your regulator and a licensed adviser.
 
 ## Install
